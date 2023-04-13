@@ -1,31 +1,11 @@
- # How to run
- - Download the latest [release](https://github.com/cis3296s23/DungeonHuntingRPG/releases)
- - Open the code in an IDE/terminal and move files into the directory of the project
- - Setup Discord bot as shown in [Technical Information](#technical-information)
- - Right click the channel you want your Discord bot to be in and copy the Channel ID
- - In bot.py, enter the Discord Bot Token & Channel ID into the section shown below
-```
-CHANNEL_ID = 
-BOT_TOKEN = 'enter token here'
-```
-- Install Discord API
-  - Go to terminal, and enter below
-```
-pip install discord.py 
-```
--  Run main.py, and the discord bot should run in the server
--  **CAUTION TO DEVELOPERS**: remember to erase the token from TOKEN = 'erase token here' before releasing any changes to public, not doing so will require you to create a new discord bot token
-
-# Technical Information 
-
-## Enable Developer Mode
+# Enable Developer Mode
 
 1. Open the discord application.
 2. On the bottom left corner of the application, click the cog wheel settings icon.
 3. Go to the "Advanced" section and tick on "Developer Mode".
 ![Screenshot (992)](https://user-images.githubusercontent.com/74037708/231637902-45067602-20ef-49fd-b115-6e21ccc6e2ff.png)
 
-## Setup Discord Bot
+# Setup Discord Bot
 
 1. Navigate to the [Discord Developer Portal](https://discord.com/developers/applications) and click New Application
 
@@ -38,7 +18,7 @@ pip install discord.py
 4. Scroll down until you see "MESSAGE CONTENT INTENT" and enable it
 ![Intent](https://user-images.githubusercontent.com/74037708/231642535-a5fed24a-8eeb-43b0-96a9-5bd6446fda05.png)
 
-## Add Discord Bot to Server
+# Add Discord Bot to Server
 
 1. Make sure you're logged on to the [Discord website](https://discord.com/).
 2. Navigate to the [Discord Developer Portal](https://discord.com/developers/applications).
